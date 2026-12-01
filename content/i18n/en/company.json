@@ -15,15 +15,15 @@
   "story": {
     "badge": "Company",
     "columns": [
-      "Green Desert is a Saudi Arabian biotechnology company founded in 2020, dedicated to developing sustainable, science-driven solutions for some of the region’s most pressing environmental and industrial challenges. Operating at the intersection of biotechnology, materials science, and circular economy principles, the company works across multiple sectors including construction, sustainable materials, plant-based products, and bio-industrial applications.",
-      "With deep expertise in industrial hemp (Cannabis sativa L.), Green Desert was the first company to obtain an official license in Saudi Arabia to research, import, and develop hemp-based solutions. This specialization enables the company to deliver regenerative materials, localized supply chains, and scalable innovations aligned with Saudi Arabia’s Vision 2030 and the ambitions of major future regional development projects.",
-      "By combining scientific research, regulatory alignment, and industrial execution, Green Desert advances plant-based technologies—both hemp-derived and beyond—to support a more resilient, low-impact, and future-ready economy across Saudi Arabia, the Middle East, and Africa."
+      "Green Desert is a Saudi biotechnology company founded in 2020 and headquartered in Riyadh, developing sustainable, science-based solutions grounded in circular economy principles. We apply biotechnology to a broad range of biological and material resources, from plants to waste streams, to create practical products and technologies that reduce environmental impact and are built for industrial scale.",
+      "Our work covers sustainable healthcare and pharmaceutical solutions, bio-based construction and insulation materials, natural fibers and sustainable textiles, natural plant-derived cosmetics, renewable biomass and biofuels, soil bioremediation, waste valorization into value-added products, and scientific education.",
+      "We draw on a strong international network of industry leaders, research institutions and government bodies, including some of Europe's foremost industrial hemp organizations. Our ambition is to build an integrated platform that brings together local manufacturing, a research and development center, a scientific database center, and an institute and training center. Through it, we partner with international companies to bring proven technologies to Saudi Arabia, adapt them to local conditions and build national capabilities, before expanding across the Middle East and North Africa."
     ]
   },
   "vision": {
     "badge": "Vision",
     "title": "Commitment to a sustainable future",
-    "body": "Green Desert’s vision is to help shape a new industrial model in which nature-based technologies are integral to economic development. GD aspires to see plant-derived materials—industrial hemp among them—become mainstream contributors to resilient infrastructure, responsible manufacturing, and long-term sustainability across the region.",
+    "body": "To turn biological resources and waste into sustainable products that are practical and viable at industrial scale. We work with international companies and research institutions to bring proven technologies to Saudi Arabia, adapt them to local conditions and train local talent to run them.",
     "phases": [
       {
         "id": "2020",
@@ -93,24 +93,24 @@
   },
   "values": {
     "title": "Our Values",
-    "subtitle": "These operating principles guide how we collaborate with government, private sector innovators, and communities across the region.",
+    "subtitle": "These three principles guide how we work with governments, companies and research institutions across the region.",
     "items": [
       {
         "id": "pioneering",
-        "title": "Regulatory pioneers",
-        "body": "Licensed to deploy hemp-based systems under Saudi environmental frameworks while shaping new guidelines alongside ministries and giga-project owners.",
+        "title": "FIRST LICENSED",
+        "body": "We were the first company in the Kingdom to receive a license of this kind. We work with ministries and giga-project owners to help create the rules that allow new industries to grow.",
         "icon": "scale"
       },
       {
-        "id": "science",
+        "id": "SCIENCE FIRST",
         "title": "Science-led impact",
-        "body": "Data, field trials, and lifecycle analysis prove measurable CO₂ sequestration, water efficiency, and material performance for our partners.",
+        "body": "We test our solutions in the field and in the lab before we offer them. Our partners get results backed by trials and data.",
         "icon": "microscope"
       },
       {
-        "id": "collaboration",
+        "id": "LOCAL PARTNERSHIPS",
         "title": "Partnership-first delivery",
-        "body": "We co-design solutions with developers, engineers, and financiers to de-risk adoption and accelerate scale.",
+        "body": "We work with international companies to bring proven technologies to Saudi Arabia. Together, we adapt them to local needs and train local talent.",
         "icon": "handshake"
       }
     ]
