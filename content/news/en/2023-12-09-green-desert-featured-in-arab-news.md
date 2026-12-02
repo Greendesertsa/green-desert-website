@@ -1,7 +1,7 @@
 ---
 title: "Green Desert featured in Arab News"
 date: 2023-12-09
-excerpt: "Green Desert is a **Saudi-based biotech startup** founded in 2020 by Abdulhadi Al-Amer and Lucas Dietrich. The company leverages industrial hemp to **support sustainability efforts in Saudi Arabia** and the wider region"
+excerpt: "Green Desert is a Saudi-based biotech startup founded in 2020 by Abdulhadi Al-Amer and Lucas Dietrich. The company leverages industrial hemp to support sustainability efforts in Saudi Arabia and the wider region"
 author: "Nour El-Shaeri from Arab News"
 image: "/arab-news.png"
 tags: [Media, Startup]
