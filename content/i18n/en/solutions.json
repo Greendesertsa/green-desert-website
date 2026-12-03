@@ -31,10 +31,10 @@
     "subtitle": "Solutions Driving Sustainable Industries",
     "sectors": [
       {
-        "id": "cultivation",
-        "title": "Cultivation",
-        "tagline": "Regenerative carbon farming",
-        "summary": "Design hemp rotations that sequester carbon, rehabilitate soil, and unlock new income streams for growers.",
+        "id": "soil Remediation",
+        "title": "Soil Remediation",
+        "tagline": "Natural remediation. Carbon capture.",
+        "summary": "Exploring Plant-based phytoremediation to help restore degraded soils and support safer, healthier environments.",
         "image": "/Cultivation.png",
         "video": null,
         "href": "/solutions/cultivation"
@@ -158,18 +158,18 @@
     }
   ],
   "details": {
-    "cultivation": {
+    "soil Remediation": {
       "showSignUp": false,
       "showWaitlist": false,
       "hero": {
-        "title": "Cultivation",
+        "title": "Soil Remediation",
         "body": "Transforming desert environments into carbon sinks. Through precision agriculture and regenerative crop rotation, we cultivate climate resilient hemp that restore soil health and supplies raw materials for Saudi Arabia's green transition.",
         "image": "/Cultivation.png"
       },
       "overview": {
         "paragraphs": [
-          "Green Desert is redefining agricultural production in arid regions. Industrial hemp cultivation goes beyond traditional farming it is a regenerative industrial model designed for challenging climates.With deep root systems and low water requirements, hemp supports soil rehabilitation and sustainable biomass production in arid regions.",
-          "Our approach transforms this resilient crop into a high-value carbon sink that restores soil health while supplying sustainable raw materials for a future-ready economy."
+          "Land degradation, salinity, and industrial contamination limit the productive use of land across arid regions. Phytoremediation offers a nature-based alternative to conventional soil treatment, using plants to help restore the soil from within.",
+          "Industrail hemp is a promising candidate. Its deep root system and rapid biomass growth can help take up certain contaminants, improve soil structure, and increase organic matter. Green Desert is exploring how this potential can support land recovery in Saudi Arabia."
         ]
       },
       "showcase": {
@@ -178,8 +178,7 @@
       },
       "approach": {
         "paragraphs": [
-          "Our approach combines science-based agronomy with regional priorities, ensuring agricultural productivity while protecting natural resources. We conduct a rigorous assessment of soil quality and land to establish a baseline for success, followed by crop selection suited for arid climates using salt-tolerant and heat-resilient genetics.",
-          "By integrating efficient water and nutrient management through precision irrigation, we minimize resource consumption. Throughout the cultivation cycle, we maintain continuous performance monitoring and optimization to ensure a reliable, high-yield sovereign feedstock supply."
+          "Our approach starts with understanding the land. We assess soil quality and contamination levels to set a baseline, then select hemp varieties suited to site conditions. Throughout the growing cycle we monitor soil and plant performance, so results are measured rather than assumed. Harvested biomass is managed responsibly according to the site's conditions and applicable regulations."
         ]
       },
       "highlights": {
