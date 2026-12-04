@@ -183,40 +183,40 @@
       },
       "highlights": {
         "title": "Capabilities",
-        "subtitle": "Advancing the Kingdom’s sustainable material security through high-yield, water-efficient regenerative agronomy.",
+        "subtitle": "Nature-based solutions for restoring degraded land.",
         "items": [
           {
-            "title": "Innovative Solutions",
-            "description": "Climate-adapted hemp cultivars and precision agriculture systems designed to perform in arid and desert-edge environments.",
+            "title": "Phytoremediation Potential",
+            "description": "helps uptake certain contaminants from soil.",
             "icon": "lightbulb",
             "image": "/innovation.jpeg"
           },
           {
-            "title": "Target Approach",
-            "description": "Custom irrigation, soil management, and agronomy tailored to Middle Eastern soil profiles and water constraints.",
+            "title": "Improves Soil Health",
+            "description": "increases organic matter and supports soil structure.",
             "icon": "target",
             "image": "/target.jpeg"
           },
           {
-            "title": "Fast Implementation",
-            "description": "Rapid growth cycles enable multiple harvests per year, accelerating biomass production and project timelines.",
+            "title": "Land Restoration",
+            "description": "contributes to the recovery of degraded land and industrial sites.",
             "icon": "zap",
             "image": "/fast-implementation.jpeg"
           },
           {
-            "title": "Relible & Secure",
-            "description": "Licensed cultivation operations with traceability and compliance frameworks.",
+            "title": "Sustainable Approach",
+            "description": "nature-based solution with long-term environmental benefits.",
             "icon": "shield",
             "image": "/Relible&Secure.png"
           },
           {
-            "title": "Scalable Growth",
-            "description": "Cultivation systems capable of expanding from local projects to national and regional level.",
+            "title": "Carbon Capture",
+            "description": "hemp's fast biomass growth supports carbon sequestration.",
             "icon": "trending-up",
             "image": "/Scalable-growth.jpeg"
           },
           {
-            "title": "Industry Leading",
+            "title": "Scalable Impact",
             "description": "Serving as the Kingdom's first licensed pioneer in industrial hemp research, setting the regional standard for arid-land biotechnology.",
             "icon": "award",
             "image": "/industry-leading.png"
