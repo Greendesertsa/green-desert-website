@@ -163,7 +163,7 @@
       "showWaitlist": false,
       "hero": {
         "title": "Soil Remediation",
-        "body": "Transforming desert environments into carbon sinks. Through precision agriculture and regenerative crop rotation, we cultivate climate resilient hemp that restore soil health and supplies raw materials for Saudi Arabia's green transition.",
+        "body": "Restoring degraded land naturally. Through plant-based phytoremediation, we explore nature-based ways to help restore degraded soils and support safer, healthier environments.",
         "image": "/Cultivation.png"
       },
       "overview": {
@@ -186,37 +186,37 @@
         "subtitle": "Nature-based solutions for restoring degraded land.",
         "items": [
           {
-            "title": "Phytoremediation Potential",
-            "description": "helps uptake certain contaminants from soil.",
+            "title": "Innovative Solutions",
+            "description": "Phytoremediation Potential: hemp cultivars suited to arid conditions, helping uptake certain contaminants from soil.",
             "icon": "lightbulb",
             "image": "/innovation.jpeg"
           },
           {
-            "title": "Improves Soil Health",
-            "description": "increases organic matter and supports soil structure.",
+            "title": "Target Approach",
+            "description": "site-specific soil assessment and agronomy tailored to each site's conditions and constraints.",
             "icon": "target",
             "image": "/target.jpeg"
           },
           {
-            "title": "Land Restoration",
-            "description": "contributes to the recovery of degraded land and industrial sites.",
+            "title": "Fast Implementation",
+            "description": "rapid growth cycles accelerate biomass production, soil improvement, and carbon capture.",
             "icon": "zap",
             "image": "/fast-implementation.jpeg"
           },
           {
-            "title": "Sustainable Approach",
-            "description": "nature-based solution with long-term environmental benefits.",
+            "title": "Reliable & Secure",
+            "description": "Licensed operations with traceability, monitoring, and compliant biomass handling.",
             "icon": "shield",
             "image": "/Relible&Secure.png"
           },
           {
-            "title": "Carbon Capture",
-            "description": "hemp's fast biomass growth supports carbon sequestration.",
+            "title": "Scalable Growth",
+            "description": "from pilot plots to large-scale remediation projects across the Kingdom.",
             "icon": "trending-up",
             "image": "/Scalable-growth.jpeg"
           },
           {
-            "title": "Scalable Impact",
+            "title": "Industry Leading",
             "description": "Serving as the Kingdom's first licensed pioneer in industrial hemp research, setting the regional standard for arid-land biotechnology.",
             "icon": "award",
             "image": "/industry-leading.png"
