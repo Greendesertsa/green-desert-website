@@ -3,7 +3,7 @@ title: "Animal Care: Bio-Based Solutions for Livestock Health and Welfare"
 date: "2024-10-20"
 excerpt: "Bio-based animal care materials improve livestock comfort while supporting healthier animals and more sustainable farming systems."
 author: "Green Desert Editorial"
-image: "/hurd-bag.png"
+image: "/blog-animal.png"
 tags:
   - "Animal care"
   - "Walfare"
