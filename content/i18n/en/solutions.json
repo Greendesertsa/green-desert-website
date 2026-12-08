@@ -31,7 +31,7 @@
     "subtitle": "Solutions Driving Sustainable Industries",
     "sectors": [
       {
-        "id": "soil-Remediation",
+        "id": "soil-remediation",
         "title": "Soil Remediation",
         "tagline": "Natural remediation. Carbon capture.",
         "summary": "Exploring Plant-based phytoremediation to help restore degraded soils and support safer, healthier environments.",
@@ -158,7 +158,7 @@
     }
   ],
   "details": {
-    "soil-Remediation": {
+    "soil-remediation": {
       "showSignUp": false,
       "showWaitlist": false,
       "hero": {
