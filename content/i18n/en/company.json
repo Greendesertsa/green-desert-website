@@ -39,7 +39,7 @@
         "title": "2021 • Launching",
         "body": "Initiated our journey by participating in biotech programs to raise awareness about industrial hemp.",
         "details": [],
-        "image":"/2021-timeline.png"
+        "image":"/2021pic.png"
       },
       {
         "id": "2022",
@@ -47,7 +47,7 @@
         "title": "2022 •Official Licensing",
         "body": "Achieved official licensing from MEWA to import, distribute, and conduct research on the hemp plant (Cannabis sativa L.)",
         "details": [],
-        "image": "/MEWA.png"
+        "image": "/2023.png"
       },
       {
         "id": "2023",
@@ -63,7 +63,15 @@
         "title": "2024 • Launching 1st prototype",
         "body": "Launched our first prototype of hemp-derived products in the Saudi market,setting new standards in sustainability.",
         "details": [],
-        "image": "/7.png"
+        "image": "/product2.png"
+      },
+      {
+        "id": "2025",
+        "year": "2025",
+        "title": "2025 • EXPANDING OUR MARKET PRESENCE",
+        "body": "Expanded our market presence through the introduction of sustainable products and the growth of our industry network.",
+        "details": [],
+        "image": "/2025market.png"
       },
       {
         "id": "2026",
@@ -82,7 +90,7 @@
           "Achieved full hemp circularity across giga assets with independently verified carbon offsets.",
           "Graduated Saudi suppliers and SMEs into the Green Saudi marketplace with long-term jobs."
         ],
-        "image": "/1Vision2030.png"
+        "image": "/2030.png"
       }
     ]
   },
