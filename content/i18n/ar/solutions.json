@@ -31,13 +31,13 @@
     "subtitle": "حلول تدعم القطاعات المستدامة",
     "sectors": [
       {
-        "id": "cultivation",
+        "id": "soil-remediation",
         "title": "الزراعة",
         "tagline": "زراعة تجديدية لتعزيز احتجاز الكربون",
         "summary": "نطوّر أنظمة زراعية تجديدية تساعد على احتجاز الكربون، واستعادة صحة التربة، وفتح مصادر دخل جديدة للمزارعين.",
         "image": "/Cultivation.png",
         "video": null,
-        "href": "/solutions/cultivation"
+        "href": "/solutions/soil-remediation"
       },
       {
         "id": "construction",
@@ -158,7 +158,7 @@
     }
   ],
   "details": {
-    "cultivation": {
+    "soil-remediation": {
       "showSignUp": false,
       "showWaitlist": false,
       "hero": {
