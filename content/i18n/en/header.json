@@ -32,8 +32,8 @@
       ]
     },
     {
-      "label": "Solutions",
-      "href": "/solutions",
+      "label": "Soil-remediation",
+      "href": "/soil-remediation",
       "lead": {
         "label": "Advancing biotechnology, scientific research, and sustainable innovation to develop practical solutions for environmental challenges and industrial applications.",
         "cta": "View all solutions",
@@ -41,8 +41,8 @@
       },
       "subItems": [
         {
-          "href": "/solutions/cultivation",
-          "label": "Cultivation",
+          "href": "/solutions/soil-remediation",
+          "label": "Soil-remediation",
           "description": "Regenerative carbon farming"
         },
         {
